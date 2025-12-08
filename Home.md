@@ -1,7 +1,7 @@
 # 👋 Welcome to AutoSignals
 
 Thanks for stopping by!  
-AutoSignals is a personal hobby project I've been building in my spare time — usually late at night, during nap times, or whenever life as a father of two gives me a few quiet moments.
+[AutoSignals](https://autosignals.xyz/) is a personal hobby project I've been building in my spare time — usually late at night, during nap times, or whenever life as a father of two gives me a few quiet moments.
 
 This wiki is *not* a polished, corporate-style documentation site.  
 It's simply a place where I’ll do my best to share notes, explanations, ideas, and updates about the project as it grows.
